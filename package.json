@@ -1,13 +1,20 @@
 {
-"name": "one-score",
-"private": true,
-"packageManager": "pnpm@9.0.0",
-"workspaces": [
-"web"
-],
-"scripts": {
-"build": "pnpm -C web build",
-"dev": "pnpm -C web dev",
-"lint": "pnpm -C web lint"
-}
+  "name": "one-score",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "workspaces": [
+    "web"
+  ],
+  "scripts": {
+    "build": "pnpm -C web build",
+    "dev": "pnpm -C web dev",
+    "lint": "pnpm -C web lint",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.8.1",
+    "@commitlint/config-conventional": "^19.8.1",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.1.6"
+  }
 }
