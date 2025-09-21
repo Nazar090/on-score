@@ -1,0 +1,13 @@
+{
+"name": "one-score",
+"private": true,
+"packageManager": "pnpm@9.0.0",
+"workspaces": [
+"web"
+],
+"scripts": {
+"build": "pnpm -C web build",
+"dev": "pnpm -C web dev",
+"lint": "pnpm -C web lint"
+}
+}

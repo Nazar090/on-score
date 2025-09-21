@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+
+# env & secrets
+.env
+.env.*
+.supabase/
+
+
+# builds
+.next/
+dist/
+coverage/
+
+
+# OS
+.DS_Store
+Thumbs.db
